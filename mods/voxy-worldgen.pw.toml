@@ -1,13 +1,13 @@
 name = "Voxy WorldGen"
-filename = "Voxy World Gen V2-26.3-2.2.4.jar"
+filename = "voxygen-26.3-3.0.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/xT0lnNE9/versions/PBUpsg0a/Voxy%20World%20Gen%20V2-26.3-2.2.4.jar"
+url = "https://cdn.modrinth.com/data/xT0lnNE9/versions/FZLopf8z/voxygen-26.3-3.0.0.jar"
 hash-format = "sha512"
-hash = "49f241bb1ffff700074c8bec6e82344faf4b762e4fda8bebf11ee39a33e2e686ede0e41c77e238dcc6d187dc982c4f36338f57a4847dbc23b46272eaad6fba4d"
+hash = "4efa9466f7d882eef478a6aad6fbf352fb1e1f5b112abef52cad7bbb85056a6e0fcbe73d24150f9490cc321b0990b2d24c10352948b50058dd09faf07fd135ed"
 
 [update]
 [update.modrinth]
 mod-id = "xT0lnNE9"
-version = "PBUpsg0a"
+version = "FZLopf8z"

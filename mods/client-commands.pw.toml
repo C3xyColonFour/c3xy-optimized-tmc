@@ -1,13 +1,13 @@
 name = "clientcommands"
-filename = "clientcommands-2.16.3.jar"
+filename = "clientcommands-2.16.5.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/7Coz83fv/versions/QkoqRvm6/clientcommands-2.16.3.jar"
+url = "https://cdn.modrinth.com/data/7Coz83fv/versions/wtn9V7sf/clientcommands-2.16.5.jar"
 hash-format = "sha512"
-hash = "0f86a57124de89fb2fc29103eeb48ac28e8a231b591bb1e136665a364c28bb2147b72cab3610b080f5baaeb7af209b16ef16decedbf36cad60fae42020ab8a84"
+hash = "cc1d9e865b002b4e1a0089c8e4c2c8a8b2c879c07ef601ec78133701e9655bf521eb9df8e186ffab7bdc3250c0c470563e3b03bf1b4a32cf344de5cf5dcc509a"
 
 [update]
 [update.modrinth]
 mod-id = "7Coz83fv"
-version = "QkoqRvm6"
+version = "wtn9V7sf"

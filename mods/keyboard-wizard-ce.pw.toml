@@ -1,13 +1,13 @@
 name = "Keyboard Wizard CE"
-filename = "keyboard-wizard-ce-fabric-26.3-1.0.0.jar"
+filename = "keyboard-wizard-community-edition-fabric-26.3-1.1.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/K9lejUXc/versions/nti7tzsH/keyboard-wizard-ce-fabric-26.3-1.0.0.jar"
+url = "https://cdn.modrinth.com/data/K9lejUXc/versions/pkYenjG2/keyboard-wizard-community-edition-fabric-26.3-1.1.2.jar"
 hash-format = "sha512"
-hash = "5133f4159d558e1c7ca4e77a771cdc1655e3c8f1fdfb14d204b9ddbc325f028ac1f61613b483dfadbc257823ed30ca9281538082cb9caf9f13280468f6049dd9"
+hash = "515b1b7e6a0061c3c04203a87b8524d1e2f871d2946c3cbae76113c91d057e1ce5a99082443e8e159a539ba523da572d8ffcf9a07f487393f152f1bb3266b295"
 
 [update]
 [update.modrinth]
 mod-id = "K9lejUXc"
-version = "nti7tzsH"
+version = "pkYenjG2"

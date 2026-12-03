@@ -1,12 +1,12 @@
 name = "C3xy's Optimized TMC"
 author = "C3xyColonFour"
-version = "1.0.1"
+version = "1.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "236387cc7b5d57b087a5767944c6bbaa21486fc9183bdfb80797c37f7a65c822"
+hash = "8d8ba76ddf9d52624a533bd4469567bc7a2a6ec256e77c915bb5c537bf8ba4db"
 
 [versions]
 fabric = "0.20.1"
