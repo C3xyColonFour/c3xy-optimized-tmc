@@ -21,12 +21,12 @@ To be included, a mod must do at least one of the following:
 - 3D Skin Layers
 - AppleSkin
 - Axiom
-- Better Block Entities
 - Better Statistics Screen
 - Carpet
 - ChunkDebug
 - clientcommands
 - Continuity
+- Debugify
 - Entity Culling
 - FerriteCore
 - ImmediatelyFast
